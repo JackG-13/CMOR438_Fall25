@@ -172,9 +172,9 @@ def Lp_distance(a, b, p: float) -> float:
     Examples
     --------
     >>> import numpy as np
-    >>> Lp_distance(np.array([1, 2, 3]), np.array([4, 0, 3]), 3)
-    3.27106631
-    >>> manhattan_distance([0, 0], [0, 0], 5)
+    >>> Lp_distance(np.array([1, 0, 3]), np.array([4, 0, 3]), 3)
+    3.0
+    >>> Lp_distance([0, 0], [0, 0], 5)
     0.0
     """
     if p < 1:

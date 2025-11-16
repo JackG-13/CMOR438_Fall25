@@ -1,6 +1,6 @@
 import pytest
 import numpy as np
-from ML_CMOR438 import manhattan_distance, euclidean_distance, Lp_distance
+from ML_CMOR438.supervised_learning.functions import manhattan_distance, euclidean_distance, Lp_distance
 
 def test_manhattan_distance_basic():
     assert manhattan_distance(np.array([1, 2, 3]), np.array([4, 0, 3])) == 5.0
@@ -35,7 +35,7 @@ def test_symmetry_and_nonnegative():
     a, b = np.array([1, 2, 3]), np.array([4, 5, 6])
     assert euclidean_distance(a, b) == euclidean_distance(b, a)
     assert manhattan_distance(a, b) == manhattan_distance(b, a)
-    assert Lp_distance(a, b, 3) == manhattan_distance(b, a, 3)
+    assert Lp_distance(a, b, 3) == Lp_distance(b, a, 3)
     assert euclidean_distance(a, b) >= 0
     assert manhattan_distance(a, b) >= 0
     assert Lp_distance(a, b, 3) >= 0
