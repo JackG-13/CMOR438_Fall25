@@ -178,7 +178,7 @@ def precision_score(y_true: ArrayLike, y_pred: ArrayLike, *, average: Optional[s
     yt, yp = _validate_pair(y_true, y_pred)
     
     if average == "binary":
-        labels = np.unique(np.concatenate(yt, yp))
+        labels = np.unique(np.concatenate([yt, yp]))
         if labels.size != 2:
             raise ValueError("Binary average requires two distinct labels.")
         pos_label = np.max(labels)
@@ -227,7 +227,7 @@ def recall_score(y_true: ArrayLike, y_pred: ArrayLike, *, average: Optional[str]
     yt, yp = _validate_pair(y_true, y_pred)
     
     if average == "binary":
-        labels = np.unique(np.concatenate(yt, yp))
+        labels = np.unique(np.concatenate([yt, yp]))
         if labels.size != 2:
             raise ValueError("Binary average requires two distinct labels.")
         pos_label = np.max(labels)

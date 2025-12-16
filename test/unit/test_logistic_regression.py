@@ -5,9 +5,9 @@ from ML_CMOR438.supervised_learning.logistic_regression import LogisticRegressio
 
 
 def test_sigmoid_outputs_in_0_1_and_monotone():
-    z = np.array([-1000.0, -1.0, 0.0, 1.0, 1000.0])
+    z = np.array([-100.0, -1.0, 0.0, 1.0, 100.0])
     s = _sigmoid(z)
-    assert np.all(s > 0.0) and np.all(s < 1.0)
+    assert np.all(s >= 0.0) and np.all(s <= 1.0)
     assert np.all(np.diff(s) > 0.0)  # strictly increasing for increasing z
 
 

@@ -272,8 +272,8 @@ def l2_normalize_rows(X: ArrayLike, *, eps: float = 1e-12, return_params: bool =
     if eps <= 0:
         raise ValueError("Epsilon must be a positive value.")
     X_arr = _ensure_2d_numeric(X, "X")
-    l2_norms = np.linalg.norms(X_arr, axis=1)
-    scale = np.max(l2_norms, eps)
+    l2_norms = np.linalg.norm(X_arr, axis=1)
+    scale = np.maximum(l2_norms, eps)
     Xs = X_arr / scale[:, None]
 
     if return_params:
@@ -504,7 +504,7 @@ def train_val_test_split(X: ArrayLike, y: Optional[ArrayLike] = None, *, test_si
 
         n_val = _bounded_count(len(remaining), val_prop_remaining)
         val_idx = remaining[:n_val]
-        test_idx = remaining[n_val:]
+        train_idx = remaining[n_val:]
 
     X_train, X_val, X_test = X_arr[train_idx], X_arr[val_idx], X_arr[test_idx]
     if y is not None:
