@@ -9,7 +9,7 @@ from __future__ import annotations
 from typing import Tuple
 import numpy as np
 
-__all__ = ["euclidean_distance", "manhattan_distance"]
+__all__ = ["euclidean_distance", "manhattan_distance", "Lp_distance"]
 
 
 def _to_1d_float_array(x, name: str) -> np.ndarray:

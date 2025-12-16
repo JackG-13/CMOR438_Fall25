@@ -1,6 +1,6 @@
 import pytest
 import numpy as np
-from ML_CMOR438.supervised_learning.functions import manhattan_distance, euclidean_distance, Lp_distance
+from ML_CMOR438.supervised_learning.distance_metrics import manhattan_distance, euclidean_distance, Lp_distance
 
 def test_manhattan_distance_basic():
     assert manhattan_distance(np.array([1, 2, 3]), np.array([4, 0, 3])) == 5.0

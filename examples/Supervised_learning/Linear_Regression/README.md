@@ -1,0 +1,3 @@
+# Linear Regression and Ridge Regression
+
+This directory contains a description of the Linear Regression and Ridge Regression algorithms in supervised learning, as well as an example demonstrating the application of the algorithm on a regression tasks. The examples are performed on the Median House Value for California Districts dataset (see https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html for details).

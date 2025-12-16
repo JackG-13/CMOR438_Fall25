@@ -1,0 +1,3 @@
+# Ensemble Methods
+
+This directory contains a description of the ensemble method in supervised learning, as well as an example demonstrating the application of the method to create a random forest using decision trees as base learners. The Diabetes Progression dataset (see https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_diabetes.html for details) is used to demonstrate the performance of the random forest.

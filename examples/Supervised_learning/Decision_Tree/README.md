@@ -1,0 +1,3 @@
+# Decision Tree (CART: Classification and Regression Tree)
+
+This directory contains a description of the decision tree algorithm in supervised learning, as well as two examples demonstrating the application of the algorithm on multi-class classification and regression tasks (the algorithm is called "regression tree" in this context). The multi-class classification example is performed on the UCI ML Wine Data Set dataset (see https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_wine.html for details). The Diabetes Progression dataset (see https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_diabetes.html for details) is used to demonstrate the regression tree.

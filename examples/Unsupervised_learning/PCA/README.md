@@ -1,0 +1,3 @@
+# Principle Component Analysis (PCA)
+
+This directory contains a description of the Principle Component Analysis algorithm in unsupervised learning, as well as an example demonstrating the application of the algorithm on a real-world data set. The example is performed on the UCI ML Breast Cancer Wisconsin (Diagnostic) dataset (see https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html for details).
