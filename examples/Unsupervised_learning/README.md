@@ -1,0 +1,1 @@
+Each folder includes a Jupyter Notebook explaining an unsupervised learning algorithm and an example showcasing its application on datasets.

@@ -1,1 +1,1 @@
-Contains examples of the supervised and unsupervised learning algorithms in source files on real-world data.
+Contains descriptions of the supervised and unsupervised learning algorithms in source files and examples on real-world data.
