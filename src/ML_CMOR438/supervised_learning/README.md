@@ -1,0 +1,1 @@
+Each file implements a supervised learning algorithm, including helper functions and a Python Class that defines the algorithms. The implemented Python class that defines the algorithms are listed in "__all__" at the top of each file.

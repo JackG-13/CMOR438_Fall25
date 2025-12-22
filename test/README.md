@@ -1,0 +1,1 @@
+Tests that verify the correctness of functionalities in the source code. Includes integration tests and unit tests.

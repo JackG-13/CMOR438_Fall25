@@ -1,0 +1,3 @@
+# K-Nearest Neighbors
+
+This directory contains a description of the K-nearest neighbors algorithm in supervised learning, as well as two examples demonstrating the application of the algorithm on classification and regression tasks. The examples are performed on the UCI ML Breast Cancer Wisconsin (Diagnostic) dataset (see https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html for details) and Median House Value for California Districts dataset (see https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html for details), respectively.

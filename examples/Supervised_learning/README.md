@@ -1,0 +1,1 @@
+Each folder contains a Jupyter Notebook explaining a supervised learning algorithm and demonstrating its application on a dataset. For algorithms suitable for regression and classification tasks, two separate examples are provided to display the algorithm's performance for each task.

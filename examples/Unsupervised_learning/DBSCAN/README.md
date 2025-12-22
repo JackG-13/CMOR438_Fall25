@@ -1,0 +1,3 @@
+# DBSCAN
+
+This directory contains a description of the Density-Based Spacial Clustering of Applications with Noise (DBSCAN) algorithm in unsupervised learning, as well as an example performing a clustering task on a real-world data set using the algorithm. The dataset used is artificially generated from the sklearn package's make_moons method (see https://scikit-learn.org/stable/modules/generated/sklearn.datasets.make_moons.html for details), which creates two interleaving half circles of data.
